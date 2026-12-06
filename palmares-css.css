@@ -21,6 +21,9 @@ a{
 #migas{
     color: black;
 }
+#volver a{
+    background-color: grey;
+}
 h2{
     text-align: left;
     color: rgb(0,82,155);
@@ -46,4 +49,6 @@ section p {
     font-size: 18px;
     margin: 10px;
 }
-
+img{
+    width: 500px;
+}
